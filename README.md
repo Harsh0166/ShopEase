@@ -45,19 +45,6 @@ The application also includes an admin dashboard for store management.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 📸 Project Screenshots
-
-### Home Page
-![Home Page](screenshots/home.png)
-
-### Product Details
-![Product Details](screenshots/product.png)
-
-### Shopping Cart
-![Shopping Cart](screenshots/cart.png)
-
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin.png)
 
 ## 🗄️ Database
 
